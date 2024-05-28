@@ -1,0 +1,3 @@
+Welcome to the assorted_doc_search wiki!
+
+This project is a relatively straightforward document search engine.  There will be two main features: an admin interface where a variety of documents can be loaded (web page, pdf, word, youtube video transcript, etc.) into a database and then search index.  And a search page that allows for powerful searching of the contents of the uploaded documents.  The searching will be handled by Apache Solr (powered by Lucene).  The user-facing web pages will be provided by a web application running in an Apache Tomcat instance.
