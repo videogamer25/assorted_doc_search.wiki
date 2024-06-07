@@ -1,5 +1,3 @@
-# Data Design (tables)
-
 Main Record table (_KV_ARTICLES_) Columns:
 * ARTICLE_ID - Integer
 * TITLE - String
