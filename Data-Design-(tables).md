@@ -8,6 +8,12 @@ Main Record table (_KV_ARTICLES_) Columns:
 
 ***
 
+Source Types table (_KV_SOURCES_) Columns:
+* SOURCE_ID - Integer
+* SOURCE_DESC - String
+
+***
+
 Article Content table (_KV_ARTICLE_TEXT_) Columns:
 * ARTICLE_ID - Integer, FK from KV_ARTICLES
 * ARTICLE_TEXT - CLOB or BLOB, will contain the text extracted from the article for re-indexing as needed.  Since it'll be accessed rarely, we should store it compressed (gzip) as either a CLOB (base64 string) or BLOB (raw bytes) to save disk space.  Likewise, we're putting it in a separate table so queries on KV_ARTICLES aren't bogged down by it.
