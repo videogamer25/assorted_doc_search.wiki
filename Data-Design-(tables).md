@@ -2,6 +2,7 @@ Main Record table (_KV_ARTICLES_) Columns:
 * ARTICLE_ID - Integer
 * TITLE - String
 * RETRIEVED_ON - Timestamp
+* PUBLISHED_ON - Timestamp
 * WEB_URL - String
 * SOURCE_ID - Integer
 * SUMMARY - String
