@@ -1,3 +1,3 @@
 This should be fairly straightforward.  We want the main search interface to be something like this (not planning to use this particular library, but it illustrates the concept very well) https://smartclient.com/smartclient/showcase/?id=filterBuilderBracketFS - it should allow for multiple search parameters to be grouped (using AND/OR) and for nested groups if possible.
 
-If we want to get really fancy later we could allow for saved searches (per-user and/or a set of admin-defined ones) so if a user has something they want to search for repeatedly that the criteria don't have to be typed in every time.
+If we want to get really fancy later we could allow for saved searches (per-user and/or a set of admin-defined ones) so if a user has something they want to search for repeatedly that the criteria don't have to be typed in every time.  A counter for common search terms at the top of the page so users can see at a glance how many hits exist for X could be helpful too.
