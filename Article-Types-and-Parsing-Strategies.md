@@ -1,1 +1,6 @@
-TODO
+# Quick Overview of Tools For Parsing Article Types
+
+* PDF - use Apache Tika to extract the text
+* Word Doc - use Apache Tika to extract the text
+* Youtube Video - copy/paste the text from Youtube's provided transcript into a text file and upload it (may also provide a text area for convenience).  The format of the transcript is pretty consistent - timestamp line, dialog line, timestamp line, dialog line...  Making a custom parser to extract the dialog from the video for searching shouldn't be a difficult task.  We should also save off the timestamps so we can specify in search results roughly where in the video the text was found.
+* Web Page (ie. news article) - use Jaunt to scrape the html from the page.  This is equivalent to loading the page in a modern browser with javascript disabled.  If needed, we can provide a "javascript enabled" checkbox which will swap Jaunt for Jauntium which is a fork of Jaunt that supports javascript should some sites not provide relevant text without running javascript code (looks like a fairly easy swap on the back-end).  We can then use it's built-in utilities to capture the text within the page html, though just doing that arbitrarily picks up a fair bit of garbage text on many sites.  Thinking a generic parser is only going to work "ok" for most sites and might even disagree with some, but it should be acceptable for a first attempt.  The ultimate solution is likely to create an editor to define parsing strategies for different domains, but we'll save that for "phase 2".
